@@ -1,4 +1,4 @@
-# AI Infrastructure From Scratch 🏗️🤖
+# AI Infrastructure From Scratch
 
 A 12-week, hands-on learning journey through the full stack of modern AI infrastructure: from how LLMs work internally, all the way to serving them in production on Kubernetes with observability.
 
@@ -72,3 +72,7 @@ Larger builds that tie several weeks together live in [projects/](./projects/). 
 ## Notes
 
 This is a personal learning repository. Notes are written for my own understanding and may contain mistakes; corrections and suggestions are welcome via issues.
+
+## License
+
+This repository is licensed under the [MIT License](./LICENSE).
